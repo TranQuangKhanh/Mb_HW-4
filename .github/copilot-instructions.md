@@ -1,0 +1,4 @@
+- [x] Project scaffolded: Android TV app in Java with TheMovieDB API
+- [x] All source, layout, and config files created
+- [x] README.md and .gitignore added
+- [ ] Push to GitHub repository
